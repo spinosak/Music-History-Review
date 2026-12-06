@@ -1,9 +1,9 @@
 // Quiz data. Add a quiz by appending an object to D.
 // Each question: [text, [choices], correctIndex or [indices], stableId]
-// Never change a question's id once it exists (weak-spot tracking depends on it).
+// Never change a question's id once it exists.
 
 // Display order of exam groups. Each quiz's `exam` must match one of these.
-const EXAMS = ["Midterm 1"];   // add "Midterm 2" here when you add its quizzes
+const EXAMS = ["Midterm 1", "Midterm 2"];  
 
 const D = [
   {
@@ -56,7 +56,7 @@ const D = [
     exam: "Midterm 1",
     qs: [
       ["Who was the most famous early Medieval writer of sequence texts?", ["Notker Balbulus", "Bernart de Ventadorn", "Eleanor of Aquitaine", "Comtessa de Dia"], 0, "c3-2-q1"],
-      ["What is the standard musical form of the sequence?", ["ABCA", "ABA’", "AA BB CC…", "A BB CC…N"], 2, "c3-2-q2"],
+      ["What is the standard musical form of the sequence?", ["ABCA", "ABA’", "AA BB CC…", "A BB CC…N"], 3, "c3-2-q2"],
       ["What is Hildegard’s Ordo virtutum?", ["a unified setting of the Mass Ordinary", "a sacred drama", "texts intended to be set to reciting tones for use in the Office", "texts and music on the subject of courtly love"], 1, "c3-2-q3"],
       ["The Dies irae is an example of what genre?", ["antiphon", "hymn", "sequence", "liturgical drama"], 2, "c3-2-q4"],
       ["Which of the following is true of Hildegard of Bingen?", ["She founded her own convent", "She was famous for her prophecies and correspondence with kings, popes, and bishops", "A greater number of surviving chants are attributed to her than to any other Medieval composer", "all of the above"], 3, "c3-2-q5"],
@@ -152,5 +152,90 @@ const D = [
       ["What was musica ficta?", ["departures from notated rhythm", "chromatic alteration", "simultaneous superimposition of two or more modes", "vocal and instrumental combinations"], 1, "c6-2-q5"],
       ["In Trecento music, the adjectives double leading-tone, Phrygian, and Landini all refer to what?", ["genres", "modes", "scales", "cadences"], 3, "c6-2-q6"],
     ]
-  }
+  },
+  // Midterm 2 quizzes
+  {
+    id: "C7-1",
+    title: "C7-1 · Renaissance overview",
+    exam: "Midterm 2",
+    qs: [
+      ["What time span is viewed, roughly speaking, of course, as coinciding with the musical Renaissance?", ["1200-1400", "1300-1500", "1400-1600", "1500-1700"], 2, "c7-1-q1"],
+      ["The term Renaissance means what in French?", ["restoration", "rebirth", "revolution", "retrospective"], 1, "c7-1-q2"],
+      ["The two principal musical textures in music by the late fifteenth century were homophony and what?", ["imitative counterpoint", "non-imitative counterpoint", "monophony", "melody and accompaniment"], 0, "c7-1-q3"],
+      ["What was the dominating intellectual movement of the Renaissance?", ["scholasticism", "existentialism", "humanism", "pragmatism"], 2, "c7-1-q4"],
+      ["In the visual arts, which of the following was not characteristic of the Renaissance?", ["naturalism", "idealized beauty", "development of techniques creating the illusion of three-dimensionality in two dimensions", "an unprecedented degree of interest in religious subjects"], 3, "c7-1-q5"],
+      ["The international (musical) style of the fifteenth century featured key elements from where?", ["Spain, England, and Italy", "Greece, Italy, and Turkey", "Spain, France, and England", "France, England, and Italy"], 3, "c7-1-q6"],
+    ]
+  },
+  {
+    id: "C7-2",
+    title: "C7-2 · Renaissance style & theory",
+    exam: "Midterm 2",
+    qs: [
+      ["The two principal musical textures in music by the late fifteenth century were homophony and what?", ["imitative counterpoint", "non-imitative counterpoint", "monophony", "melody and accompaniment"], 0, "c7-2-q1"],
+      ["Limiting dissonance to 1) passing and neighbor tones on weak beats and 2) “suspensions” at cadences; and forbidding parallel fifths and octaves, were stated by whom as illustrating the superiority of fifteenth-century music over earlier music?", ["Dunstable", "Dufay", "Binchois", "Okeghem", "Busnois", "Tinctoris"], 5, "c7-2-q2"],
+      ["Which of the following is not true of Renaissance music?", ["Its creators avoided writings on music from ancient Greece", "Its creators increasingly viewed works of music as works of art", "Emotional expression and meaning of words were valued", "It was viewed as an important part of every citizen’s education and a means of enjoyment"], 0, "c7-2-q3"],
+      ["Just intonation, mean-tone temperament, and equal temperament are all what?", ["new tunings cultivated during the Renaissance", "types of strings used on string and keyboard instruments and the harp", "new harmonies, which led increasingly to the establishment of tonality", "new, experimental tone colors cultivated in singing"], 0, "c7-2-q4"],
+      ["The first collections of polyphonic music printed wholly from movable type were produced where?", ["London", "Paris", "Venice", "Rome"], 2, "c7-2-q5"],
+      ["Which of the following did not occur during the Renaissance?", ["Reformation", "French Revolution", "American Revolution", "Industrial Revolution"], 3, "c7-2-q6"],
+    ]
+  },
+  {
+    id: "C8-1",
+    title: "C8-1 · Dunstable, Dufay & 15th-century style",
+    exam: "Midterm 2",
+    qs: [
+      ["Which of the following was not a key element of the contenance angloise?", ["abundant use of thirds and sixths", "primarily syllabic text setting", "homorhythmic textures", "complex melody in irregular phrases"], 3, "c8-1-q1"],
+      ["Who wrote Quam pulchra es?", ["John Dunstable", "Johannes Tinctoris", "Gilles Binchois", "Guillaume Dufay"], 0, "c8-1-q2"],
+      ["Quam pulchra es is an example of what genre of the fifteenth century?", ["polyphonic chanson", "polyphonic Mass movement", "motet", "Italian madrigal"], 2, "c8-1-q3"],
+      ["Binchois, Dufay, and many other important composers of the fifteenth century lived and worked where?", ["Germany", "Burgundy", "Italy", "France"], 1, "c8-1-q4"],
+      ["Hemiola pertains to what element of music?", ["texture", "harmony", "rhythm", "tone color"], 2, "c8-1-q5"],
+      ["In the fifteenth century, a polyphonic setting of a secular poem in French was called a what?", ["cantilena", "rondeau", "chanson", "motet"], 2, "c8-1-q6"],
+    ]
+  },
+  {
+    id: "C8-2",
+    title: "C8-2 · Masses: Dufay & Ockeghem",
+    exam: "Midterm 2",
+    qs: [
+      ["Guillaume Dufay’s Missa Se la face ay pale incorporates a melody from what?", ["a virelai by Francesco Landini", "a monophonic rondeau by Guillaume de Machaut", "a ballade by Dufay", "a carol by John Dunstable"], 2, "c8-2-q1"],
+      ["What kind of mass is Dufay’s Missa Se la face ay pale?", ["plainsong mass", "motto mass", "cantus-firmus mass", "cantus-firmus/imitation mass"], 2, "c8-2-q2"],
+      ["What is augmentation?", ["adding extra voices to an already polyphonic texture", "adding text to melismatic sections from pre-existing polyphonic works", "increasing rhythmic values in a melody, while maintaining the rhythmic proportions from the original", "adding instruments to a polyphonic vocal work"], 2, "c8-2-q3"],
+      ["What number of voices in the mass became standard by the later fifteenth century?", ["3", "4", "5", "6"], 1, "c8-2-q4"],
+      ["The word caput means what?", ["dragon", "serpent", "head", "tail"], 2, "c8-2-q5"],
+      ["In Ockeghem’s Missa Caput, what dissonant interval repeatedly appears between the lowest voice and one of the upper voices?", ["minor second", "major seventh", "tritone", "all of the above"], 2, "c8-2-q6"],
+    ]
+  },
+  {
+    id: "C9",
+    title: "C9 · Josquin’s era, imitation & Mass types",
+    exam: "Midterm 2",
+    qs: [
+      ["The first generation of Renaissance composers (including Dunstable and Dufay) was followed by a generation whose two most famous and influential composers were Johannes Ockeghem and whom?", ["Leonel Power", "Antoine Busnois (Busnoys)", "Charles the Bold", "Jacob Obrect"], 1, "c9-q1"],
+      ["Who of the following belongs to the third generation of Renaissance composers (born around 1450 and active till roughly 1520)?", ["Jacob Obrecht", "Henricus Isaac", "Josquin Deprez", "all of the above"], 3, "c9-q2"],
+      ["A series of imitative entrances is called what?", ["exposition", "imitative counterpoint", "point of imitation", "imitative paraphrase"], 2, "c9-q3"],
+      ["Two or more voices (melodies) derived from a single notated voice (melody) is called a what?", ["canon", "inversion", "retrograde", "retrograde inversion"], 0, "c9-q4"],
+      ["A variation of a melody where the same intervals are used but in the opposite direction is called what?", ["canon", "inversion", "retrograde", "retrograde inversion"], 1, "c9-q5"],
+      ["A melody played backward is called what?", ["canon", "inversion", "retrograde", "retrograde inversion"], 2, "c9-q6"],
+      ["Gestures in music created to reflect or reinforce visual images suggested by the text came to be called what during the Renaissance?", ["text depiction", "text expression", "leitmotif(s)", "l’imitation musicale"], 0, "c9-q7"],
+      ["Music reflecting the emotion(s) or mood(s) of a text came to be called what during the Renaissance?", ["text depiction", "text expression", "leitmotif(s)", "l’imitation musicale"], 1, "c9-q8"],
+      ["What kind of mass is the result of a composer borrowing extensively from all voices in a polyphonic original?", ["cantus-firmus mass", "imitation mass", "paraphrase mass", "motto mass"], 1, "c9-q9"],
+      ["What kind of mass is the result of a borrowed melody, in its entirety, appearing in the tenor voice in long note values?", ["cantus-firmus mass", "imitation mass", "paraphrase mass", "motto mass"], 0, "c9-q10"],
+      ["What kind of mass features an altered form of a borrowed melody in all voices, the texture being mostly imitative but with passages in homophony?", ["cantus-firmus mass", "imitation mass", "paraphrase mass", "motto mass"], 2, "c9-q11"],
+      ["Who did the Duke of Ferrara hire as maestro di cappella in spite of the fact that he “demanded a higher salary and composed only when he wanted to and not when asked”?", ["Ockeghem", "Obrecht", "Isaac", "Josquin"], 3, "c9-q12"],
+    ]
+  },
+  {
+    id: "C11",
+    title: "C11 · Reformation & Counter-Reformation",
+    exam: "Midterm 2",
+    qs: [
+      ["Which of the following was not one of the three main branches of Protestantism?", ["Lutheran movement", "Calvinist movement", "Church of England", "Puritan movement"], 3, "c11-q1"],
+      ["Which of the following new genres was closely associated with the Lutheran movement?", ["metrical psalm", "anthem", "service", "chorale"], 3, "c11-q2"],
+      ["Which of the following new genres was closely associated with the Calvinist movement?", ["metrical psalm", "anthem", "service", "chorale"], 0, "c11-q3"],
+      ["Which of the following new genres was associated with the Church of England?", ["metrical psalm", "anthem", "chorale", "chorale prelude"], 1, "c11-q4"],
+      ["After what year did it become customary for chorales in cantional style to be performed in Lutheran churches with the organist playing all the parts and the congregation singing the chorale itself in unison?", ["1500", "1550", "1600", "1700"], 2, "c11-q5"],
+      ["Giovanni Pierluigi da Palestrina’s Pope Marcellus Mass reveals what, in accordance with perhaps the only demand made by the Council of Trent with regard to polyphonic (Mass) music?", ["a texture never exceeding three voices", "a texture never less dense than ten voices", "a texture in which the text itself is never obscured by polyphony", "a text in Italian, not Latin"], 2, "c11-q6"],
+    ]
+  },
 ];

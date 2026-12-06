@@ -13,7 +13,7 @@ function clr(){if(confirm('Clear your weak-spots list?')){sv({});home()}}
 function home(){
   const newest=EXAMS[EXAMS.length-1];
   app.innerHTML=`<h1>Music History Quiz Practice</h1>
-  <p class="mut">Pick a quiz to practice. You get instant feedback after each question.</p>
+  <p class="mut">Pick a quiz to practice.</p>
   <label class="mut"><input type="checkbox" id="shf" ${shuffle?'checked':''}> Shuffle question order</label>
   ${wk()}
   <button class="q" onclick="go('all')"><b>All quizzes (cumulative)</b><br><span class="mut">${tot} questions</span></button>`+
