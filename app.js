@@ -15,16 +15,16 @@ function home(){
   app.innerHTML=`<h1>Music History Quiz Practice</h1>
   <p class="mut">Pick a quiz to practice.</p>
   <label class="mut"><input type="checkbox" id="shf" ${shuffle?'checked':''}> Shuffle question order</label>
-  ${wk()}
-  <button class="q" onclick="go('all')"><b>All quizzes (cumulative)</b><br><span class="mut">${tot} questions</span></button>`+
-  EXAMS.map(e=>{
+  ${wk()}`+
+  [...EXAMS].reverse().map(e=>{
     const qz=D.filter(d=>d.exam==e), n=qz.reduce((s,d)=>s+d.qs.length,0);
     // open the newest exam by default
-    return `<details ${e==newest?'open':''}> 
+    return `<details ${e==newest?'open':''}>
       <summary>${e} <span class="mut">· ${qz.length} quizzes · ${n} questions</span></summary>
       <button class="q" onclick="go('exam:${e}')"><b>All of ${e} mixed</b></button>
       ${qz.map(d=>`<button class="q" onclick="go('${d.id}')"><b>${d.title}</b><br><span class="mut">${d.qs.length} question${d.qs.length>1?'s':''}</span></button>`).join('')}
-    </details>`}).join('');
+    </details>`}).join('')
+  +`<button class="q" onclick="go('all')"><b>All quizzes (cumulative)</b><br><span class="mut">${tot} questions</span></button>`;
   document.getElementById('shf').onchange=e=>shuffle=e.target.checked;
 }
 
