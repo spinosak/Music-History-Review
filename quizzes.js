@@ -225,6 +225,19 @@ const D = [
       ["Who did the Duke of Ferrara hire as maestro di cappella in spite of the fact that he “demanded a higher salary and composed only when he wanted to and not when asked”?", ["Ockeghem", "Obrecht", "Isaac", "Josquin"], 3, "c9-q12"],
     ]
   },
+   {
+    id: "C10",
+    title: "C10 · Madrigal & English song",
+    exam: "Midterm 2",
+    qs: [
+      ["Who wrote The Book of the Courtier?", ["Baldassare Castiglione", "Juan del Encina", "Jacques Arcadelt", "John Dowland"], 0, "c10-q1"],
+      ["Which of the following is not true of the typical sixteenth-century Italian madrigal?", ["It features a variety of homophonic and polyphonic textures", "Its music conveys the meaning of the text through text depiction and text expression", "It rarely exceeds three voices", "It was originally meant primarily for the enjoyment of the performers themselves", "Its form is through-composed", "It features a single-stanza poem"], 2, "c10-q2"],
+      ["Women’s vocal ensembles from what two Italian cities formed a serious musical rivalry in the 1570s?", ["Rome and Venice", "Florence and Siena", "Mantua and Ferrara", "Vicenza and Padua"], 2, "c10-q3"],
+      ["Who was the master of the consort song?", ["William Byrd", "Henry VIII", "Anne Boleyn", "Thomas Campion"], 0, "c10-q4"],
+      ["Who of the following was not one of the leading English madrigal composers?", ["Thomas Morley", "Thomas Weelkes", "John Wilbye", "John Dowland"], 3, "c10-q5"],
+      ["Who wrote the lute song Flow, My Tears?", ["Thomas Morley", "Thomas Weelkes", "John Wilbye", "John Dowland"], 3, "c10-q6"],
+    ]
+  },
   {
     id: "C11",
     title: "C11 · Reformation & Counter-Reformation",
@@ -236,6 +249,32 @@ const D = [
       ["Which of the following new genres was associated with the Church of England?", ["metrical psalm", "anthem", "chorale", "chorale prelude"], 1, "c11-q4"],
       ["After what year did it become customary for chorales in cantional style to be performed in Lutheran churches with the organist playing all the parts and the congregation singing the chorale itself in unison?", ["1500", "1550", "1600", "1700"], 2, "c11-q5"],
       ["Giovanni Pierluigi da Palestrina’s Pope Marcellus Mass reveals what, in accordance with perhaps the only demand made by the Council of Trent with regard to polyphonic (Mass) music?", ["a texture never exceeding three voices", "a texture never less dense than ten voices", "a texture in which the text itself is never obscured by polyphony", "a text in Italian, not Latin"], 2, "c11-q6"],
+    ]
+  },
+  {
+    id: "C12-1",
+    title: "C12-1 · Instruments & dances",
+    exam: "Midterm 2",
+    qs: [
+      ["Virginal, clavecin, and clavicembalo are different names for what instrument?", ["pianoforte", "organ", "harpsichord", "clavichord"], 2, "c12-1-q1"],
+      ["What was the most popular household instrument during the sixteenth century?", ["harpsichord", "viola da gamba", "sackbut", "lute"], 3, "c12-1-q2"],
+      ["A group of instruments belonging to the same “family” came to be called what in England?", ["consort", "mixed consort", "ensemble", "canzona"], 0, "c12-1-q3"],
+      ["Which of the following is not one of the five general categories of Renaissance instrumental music?", ["arrangements of polyphonic vocal music", "ceremonial music", "variations", "abstract works"], 1, "c12-1-q4"],
+      ["One extensively cultivated pair of dances in the instrumental realm was the pavane and what?", ["basse dance", "allemande", "loure", "galliard"], 3, "c12-1-q5"],
+      ["Which of these dances was vigorous, “including rapidly executed kicks, leaps, and landings, with a new motion on every beat”?", ["basse dance", "allemande", "loure", "galliard"], 3, "c12-1-q6"],
+    ]
+  },
+  {
+    id: "C12-2",
+    title: "C12-2 · Instrumental genres & Gabrieli",
+    exam: "Midterm 2",
+    qs: [
+      ["The words prelude, fantasia, ricercare, and toccata belong to what category of Renaissance instrumental music?", ["arrangements of polyphonic vocal music", "dance music", "settings of existing melodies", "variations", "abstract INSTRUMENTAL works"], 4, "c12-2-q1"],
+      ["What is an appropriate word for a short, repeated melody in the bass?", ["obligato", "ostinato", "avocado", "descant"], 1, "c12-2-q2"],
+      ["Luys de Narváez, Antonio de Cabezón, and lutenist Enriquez de Valderrábano were all composers known for what?", ["dance music", "variations", "canzonas", "sonatas"], 1, "c12-2-q3"],
+      ["In the source reading, a French traveler to Milan rhapsodizes on the ability of Francesco da Milano to move his listeners by playing what instrument?", ["viola da gamba", "lute", "harpsichord", "clavichord"], 1, "c12-2-q4"],
+      ["Giovanni Gabrieli is associated with what city?", ["Rome", "Venice", "Florence", "Naples"], 1, "c12-2-q5"],
+      ["Which of the following genres was Gabrieli’s specialty?", ["fugue", "polychoral motet and ensemble canzona", "theme and variations", "concerto"], 1, "c12-2-q6"],
     ]
   },
 ];
