@@ -177,7 +177,7 @@ const D = [
       ["Which of the following is not true of Renaissance music?", ["Its creators avoided writings on music from ancient Greece", "Its creators increasingly viewed works of music as works of art", "Emotional expression and meaning of words were valued", "It was viewed as an important part of every citizen’s education and a means of enjoyment"], 0, "c7-2-q3"],
       ["Just intonation, mean-tone temperament, and equal temperament are all what?", ["new tunings cultivated during the Renaissance", "types of strings used on string and keyboard instruments and the harp", "new harmonies, which led increasingly to the establishment of tonality", "new, experimental tone colors cultivated in singing"], 0, "c7-2-q4"],
       ["The first collections of polyphonic music printed wholly from movable type were produced where?", ["London", "Paris", "Venice", "Rome"], 2, "c7-2-q5"],
-      ["Which of the following occurred during the Renaissance?", ["Reformation", "French Revolution", "American Revolution", "Industrial Revolution"], 3, "c7-2-q6"],
+      ["Which of the following occurred during the Renaissance?", ["Reformation", "French Revolution", "American Revolution", "Industrial Revolution"], 0, "c7-2-q6"],
     ]
   },
   {
